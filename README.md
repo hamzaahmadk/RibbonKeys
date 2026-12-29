@@ -52,3 +52,7 @@ Item names can include file names, for example in Switch Windows.
 
 The keyboard tap exists only while an Office app is in front. Keep it that way: a live
 tap whose permission is removed freezes all input on the Mac.
+
+## License
+
+[MIT](LICENSE)
