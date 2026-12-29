@@ -6,11 +6,20 @@ you press, as on Windows: `Alt W F F` freezes panes.
 
 Works in Excel, Word and PowerPoint.
 
-## Setup
+## Install
 
-1. In Excel: Settings > Accessibility > KeyTips, set the activation keystroke to ⌥.
-2. Build with `./scripts/build-app.sh`, then open `dist/RibbonKeys.app`.
-3. Allow it in System Settings > Privacy & Security > Accessibility.
+Needs macOS 14 or later, and a version of Office for Mac that has KeyTips.
+
+1. Download the zip from [Releases](https://github.com/hamzaahmadk/RibbonKeys/releases/latest),
+   unzip it, and move RibbonKeys to your Applications folder.
+2. Open it. The app isn't notarized by Apple, so macOS blocks it the first time. Go to
+   System Settings > Privacy & Security, scroll down, and click **Open Anyway**.
+3. Allow RibbonKeys in System Settings > Privacy & Security > Accessibility.
+4. In Excel: Settings > Accessibility > KeyTips, set the activation keystroke to ⌥.
+
+To build it yourself instead, run `./scripts/build-app.sh` and open `dist/RibbonKeys.app`.
+
+**Quit RibbonKeys before turning off its Accessibility access.**
 
 ## Behavior
 
