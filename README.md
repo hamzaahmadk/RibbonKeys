@@ -1,3 +1,5 @@
+<img src="Resources/icon.png" width="128" alt="RibbonKeys icon">
+
 # RibbonKeys
 
 Finishes the job Office for Mac's KeyTips start. Press Option (Alt), follow the letters
@@ -45,6 +47,10 @@ That is app > keys that open the menu > item name > letter. Your file wins over
 The app has no permanent signature, so macOS treats each build as a new app.
 **Quit RibbonKeys first**, then remove its Accessibility entry, rebuild, open it, and
 allow it again.
+
+## Icon
+
+`swift scripts/make-icon.swift Resources` redraws it.
 
 ## Diagnostics
 
