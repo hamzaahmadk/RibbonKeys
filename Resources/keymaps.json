@@ -1,0 +1,440 @@
+{
+  "excel": {
+    "HV": {
+      "Paste": "P",
+      "Formulas": "F",
+      "Formulas and Number Formatting": "O",
+      "Keep Source Formatting": "K",
+      "No Borders": "B",
+      "Keep Source Column Widths": "W",
+      "Transpose": "T",
+      "Paste Values": "V",
+      "Values": "V",
+      "Values and Number Formatting": "A",
+      "Values and Source Formatting": "E",
+      "Formatting": "R",
+      "Paste Link": "N",
+      "Link Cells": "N",
+      "Picture": "U",
+      "Paste as Picture": "U",
+      "Linked Picture": "I",
+      "Match Destination Formatting": "M",
+      "Paste Special": "S"
+    },
+    "HC": {
+      "Copy": "C",
+      "Copy as Picture": "P"
+    },
+    "H3": {
+      "Underline": "U",
+      "Single Underline": "U",
+      "Double Underline": "D"
+    },
+    "HB": {
+      "Bottom Border": "O",
+      "Top Border": "P",
+      "Left Border": "L",
+      "Right Border": "R",
+      "No Border": "N",
+      "All Borders": "A",
+      "Outside Borders": "S",
+      "Thick Box Border": "T",
+      "Thick Outside Borders": "T",
+      "Bottom Double Border": "B",
+      "Thick Bottom Border": "H",
+      "Top and Bottom Border": "D",
+      "Top and Thick Bottom Border": "C",
+      "Top and Double Bottom Border": "U",
+      "Draw Border": "W",
+      "Draw Border Grid": "G",
+      "Erase Border": "E",
+      "Line Color": "I",
+      "Line Style": "Y",
+      "More Borders": "M"
+    },
+    "HH": {
+      "No Fill": "N",
+      "More Colors": "M"
+    },
+    "HFC": {
+      "Automatic": "A",
+      "More Colors": "M"
+    },
+    "HFQ": {
+      "Angle Counterclockwise": "O",
+      "Angle Clockwise": "L",
+      "Vertical Text": "V",
+      "Rotate Text Up": "U",
+      "Rotate Text Down": "D",
+      "Format Cell Alignment": "M"
+    },
+    "HM": {
+      "Merge and Center": "C",
+      "Merge Across": "A",
+      "Merge Cells": "M",
+      "Unmerge Cells": "U"
+    },
+    "HL": {
+      "Highlight Cells Rules": "H",
+      "Top/Bottom Rules": "T",
+      "Data Bars": "D",
+      "Color Scales": "S",
+      "Icon Sets": "I",
+      "New Rule": "N",
+      "Clear Rules": "C",
+      "Manage Rules": "R"
+    },
+    "HLH": {
+      "Greater Than": "G",
+      "Less Than": "L",
+      "Between": "B",
+      "Equal To": "E",
+      "Text that Contains": "T",
+      "A Date Occurring": "A",
+      "Duplicate Values": "D",
+      "More Rules": "M"
+    },
+    "HLT": {
+      "Top 10 Items": "T",
+      "Top 10%": "P",
+      "Bottom 10 Items": "B",
+      "Bottom 10%": "O",
+      "Above Average": "A",
+      "Below Average": "V",
+      "More Rules": "M"
+    },
+    "HLC": {
+      "Clear Rules from Selected Cells": "S",
+      "Clear Rules from Entire Sheet": "E",
+      "Clear Rules from This Table": "T",
+      "Clear Rules from This PivotTable": "P"
+    },
+    "HI": {
+      "Insert Cells": "I",
+      "Insert Sheet Rows": "R",
+      "Insert Sheet Columns": "C",
+      "Insert Sheet": "S"
+    },
+    "HD": {
+      "Delete Cells": "D",
+      "Delete Sheet Rows": "R",
+      "Delete Sheet Columns": "C",
+      "Delete Sheet": "S",
+      "Delete Table Rows": "L",
+      "Delete Table Columns": "M"
+    },
+    "HO": {
+      "Row Height": "H",
+      "AutoFit Row Height": "A",
+      "Column Width": "W",
+      "AutoFit Column Width": "I",
+      "Default Width": "D",
+      "Hide and Unhide": "U",
+      "Rename Sheet": "R",
+      "Move or Copy Sheet": "M",
+      "Tab Color": "T",
+      "Protect Sheet": "P",
+      "Unprotect Sheet": "P",
+      "Lock Cell": "L",
+      "Format Cells": "E"
+    },
+    "HOU": {
+      "Hide Rows": "R",
+      "Hide Columns": "C",
+      "Hide Sheet": "S",
+      "Unhide Rows": "O",
+      "Unhide Columns": "L",
+      "Unhide Sheet": "H",
+      "Unhide Sheets": "H"
+    },
+    "HU": {
+      "Sum": "S",
+      "AutoSum": "S",
+      "Average": "A",
+      "Count Numbers": "C",
+      "Max": "M",
+      "Min": "I",
+      "More Functions": "F"
+    },
+    "MU": {
+      "Sum": "S",
+      "AutoSum": "S",
+      "Average": "A",
+      "Count Numbers": "C",
+      "Max": "M",
+      "Min": "I",
+      "More Functions": "F"
+    },
+    "HFI": {
+      "Down": "D",
+      "Right": "R",
+      "Up": "U",
+      "Left": "L",
+      "Across Worksheets": "A",
+      "Across Sheets": "A",
+      "Series": "S",
+      "Justify": "J",
+      "Flash Fill": "F"
+    },
+    "HE": {
+      "Clear All": "A",
+      "Clear Formats": "F",
+      "Clear Contents": "C",
+      "Clear Comments": "M",
+      "Clear Comments and Notes": "M",
+      "Clear Hyperlinks": "L",
+      "Remove Hyperlinks": "R",
+      "Clear Links": "L"
+    },
+    "HS": {
+      "Sort A to Z": "S",
+      "Sort Smallest to Largest": "S",
+      "Sort Oldest to Newest": "S",
+      "Sort Z to A": "O",
+      "Sort Largest to Smallest": "O",
+      "Sort Newest to Oldest": "O",
+      "Custom Sort": "U",
+      "Filter": "F",
+      "Clear": "C",
+      "Reapply": "Y"
+    },
+    "HFD": {
+      "Find": "F",
+      "Replace": "R",
+      "Go To": "G",
+      "Go To Special": "S",
+      "Formulas": "U",
+      "Comments": "M",
+      "Notes": "M",
+      "Conditional Formatting": "C",
+      "Constants": "N",
+      "Data Validation": "V",
+      "Select Objects": "O",
+      "Selection Pane": "P"
+    },
+    "PO": {
+      "Portrait": "P",
+      "Landscape": "L"
+    },
+    "PR": {
+      "Set Print Area": "S",
+      "Clear Print Area": "C",
+      "Add to Print Area": "A"
+    },
+    "PB": {
+      "Insert Page Break": "I",
+      "Remove Page Break": "R",
+      "Reset All Page Breaks": "A"
+    },
+    "MX": {
+      "Automatic": "A",
+      "Automatic Except for Data Tables": "E",
+      "Automatic Except Data Tables": "E",
+      "Manual": "M"
+    },
+    "AV": {
+      "Data Validation": "V",
+      "Circle Invalid Data": "I",
+      "Clear Validation Circles": "R"
+    },
+    "AG": {
+      "Group": "G",
+      "Auto Outline": "A"
+    },
+    "AU": {
+      "Ungroup": "U",
+      "Clear Outline": "C"
+    },
+    "AW": {
+      "Scenario Manager": "S",
+      "Goal Seek": "G",
+      "Data Table": "T"
+    },
+    "WF": {
+      "Freeze Panes": "F",
+      "Unfreeze Panes": "F",
+      "Freeze Top Row": "R",
+      "Freeze First Column": "C"
+    },
+    "*": {
+      "av": "1",
+      "hi": "1",
+      "hd": "1",
+      "mi": "1",
+      "wp": "1",
+      "wu": "1",
+      "ah": "1",
+      "np": "1"
+    },
+    "MA": {
+      "Remove Arrows": "A",
+      "Remove Precedent Arrows": "P",
+      "Remove Dependent Arrows": "D"
+    },
+    "MK": {
+      "Error Checking": "K",
+      "Trace Error": "E",
+      "Circular References": "C"
+    },
+    "MM": {
+      "Define Name": "D",
+      "Apply Names": "A"
+    },
+    "MI": {},
+    "AR": {
+      "Refresh All": "A",
+      "Refresh": "R",
+      "Refresh Status": "S",
+      "Cancel Refresh": "C",
+      "Connection Properties": "O"
+    },
+    "PM": {
+      "Custom Margins": "A"
+    }
+  },
+  "word": {
+    "HV": {
+      "Keep Source Formatting": "K",
+      "Merge Formatting": "M",
+      "Use Destination Styles": "S",
+      "Use Destination Theme": "H",
+      "Picture": "U",
+      "Keep Text Only": "T",
+      "Paste Special": "S",
+      "Set Default Paste": "A"
+    },
+    "PM": {
+      "Custom Margins": "A"
+    },
+    "PO": {
+      "Portrait": "P",
+      "Landscape": "L"
+    },
+    "PB": {
+      "Page": "P",
+      "Column": "C",
+      "Text Wrapping": "T",
+      "Next Page": "N",
+      "Section Break (Next Page)": "N",
+      "Continuous": "O",
+      "Section Break (Continuous)": "O",
+      "Even Page": "E",
+      "Odd Page": "D"
+    },
+    "PJ": {
+      "One": "O",
+      "Two": "W",
+      "Three": "T",
+      "Left": "L",
+      "Right": "R",
+      "More Columns": "C"
+    },
+    "PTW": {
+      "In Line with Text": "I",
+      "Square": "S",
+      "Tight": "T",
+      "Through": "H",
+      "Top and Bottom": "O",
+      "Behind Text": "D",
+      "In Front of Text": "N",
+      "Edit Wrap Points": "E",
+      "More Layout Options": "L"
+    },
+    "PAF": {
+      "Bring to Front": "R",
+      "Bring Forward": "F",
+      "Bring in Front of Text": "T",
+      "Bring Forwards": "F"
+    },
+    "PAE": {
+      "Send to Back": "K",
+      "Send Backward": "B",
+      "Send Behind Text": "H",
+      "Send Backwards": "B"
+    },
+    "HB": {
+      "Bottom Border": "B",
+      "Top Border": "P",
+      "Left Border": "L",
+      "Right Border": "R",
+      "No Border": "N",
+      "All Borders": "A",
+      "Outside Borders": "S",
+      "Inside Borders": "I",
+      "Inside Horizontal Border": "H",
+      "Inside Vertical Border": "V",
+      "Horizontal Line": "Z",
+      "Draw Table": "D",
+      "View Gridlines": "G",
+      "Borders and Shading": "O"
+    },
+    "PAA": {
+      "Align Left": "L",
+      "Align Center": "C",
+      "Align Right": "R",
+      "Align Top": "T",
+      "Align Middle": "M",
+      "Align Bottom": "B",
+      "Distribute Horizontally": "H",
+      "Distribute Vertically": "V",
+      "Align to Page": "P",
+      "Align to Margin": "A",
+      "View Gridlines": "S",
+      "Grid Settings": "G",
+      "Align to Left": "L",
+      "Align to Center": "C",
+      "Align to Right": "R",
+      "Align to Top": "T",
+      "Align to Middle": "M",
+      "Align to Bottom": "B"
+    }
+  },
+  "powerpoint": {
+    "HV": {
+      "Use Destination Theme": "H",
+      "Keep Source Formatting": "K",
+      "Picture": "U",
+      "Keep Text Only": "T",
+      "Paste Special": "S"
+    },
+    "HG": {
+      "Bring to Front": "R",
+      "Send to Back": "K",
+      "Bring Forward": "F",
+      "Send Backward": "B",
+      "Group": "G",
+      "Ungroup": "U",
+      "Regroup": "E",
+      "Align": "A",
+      "Rotate": "O",
+      "Selection Pane": "P",
+      "Bring Forwards": "F",
+      "Send Backwards": "B"
+    },
+    "HGA": {
+      "Align Left": "L",
+      "Align Center": "C",
+      "Align Right": "R",
+      "Align Top": "T",
+      "Align Middle": "M",
+      "Align Bottom": "B",
+      "Distribute Horizontally": "H",
+      "Distribute Vertically": "V",
+      "Align to Slide": "A",
+      "Align Selected Objects": "O",
+      "Align to Left": "L",
+      "Align to Center": "C",
+      "Align to Right": "R",
+      "Align to Top": "T",
+      "Align to Middle": "M",
+      "Align to Bottom": "B"
+    },
+    "HGO": {
+      "Rotate Right 90°": "R",
+      "Rotate Left 90°": "L",
+      "Flip Vertical": "V",
+      "Flip Horizontal": "H",
+      "More Rotation Options": "M"
+    }
+  }
+}
