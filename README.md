@@ -33,9 +33,14 @@ To build it yourself instead, run `./scripts/build-app.sh` and open `dist/Ribbon
 - Items with no known Windows letter get a free one, usually from their name.
   Galleries of more than 20 choices, such as colors, get none.
 
+## Settings
+
+Open RibbonKeys again from Spotlight or Finder while it's running, or choose Settings
+from the ⌥ menu bar icon. You can hide that icon there.
+
 ## Changing letters
 
-⌥ menu bar icon > Customize Shortcuts, edit the file, then Reload Shortcuts:
+In Settings, click Customize next to Shortcuts, edit the file, then click Reload:
 
     { "excel": { "WF": { "Freeze Top Row": "R" } } }
 
